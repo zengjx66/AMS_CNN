@@ -66,6 +66,4 @@ Per-sequence results: Table 1 of the paper.
 }
 ```
 
-## Contact
 
-Li Yu · hustlyu@hust.edu.cn
