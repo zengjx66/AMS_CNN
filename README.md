@@ -4,8 +4,7 @@
 
 Official implementation of *Adaptive Multi-Size CNN: Fast Mode Decision for VVC-SCC*.
 
-**Authors:** Jiaxin Zeng, Linyun Liu, Licong Ma, Wanglin Lai, Li Yu (Huazhong University of Science and Technology)
-
+**Authors:** Jiaxin Zeng, Linyun Liu, Licong Ma, Wanglin Lai, Li Yu 
 ## Overview
 
 AMS-CNN speeds up VVC **intra mode decision** by pruning the RDO candidate list:
